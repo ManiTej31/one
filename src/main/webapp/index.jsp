@@ -1362,8 +1362,8 @@
 
 <body>
     <div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">A LITTLE
-            SOMETHING EXTRA FOR YOUR FIRST ORDER</span><strong class="offer-headline">GET <span>70%
-                OFFERRRR</span></strong><a class="offer-cta" href="#products">SHOP THE OFFER <i
+            SOMETHING EXTRA FOR YOUR FIRST ORDER</span><strong class="offer-headline">GET <span>80%
+                OFFER</span></strong><a class="offer-cta" href="#products">SHOP THE OFFER <i
                 class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Your first NexusShop order ·
             Limited-time welcome offer</span></div>
     <header>
